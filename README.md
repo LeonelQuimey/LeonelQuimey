@@ -18,6 +18,7 @@
 
 | Proyecto | Qué es | Tecnologías |
 |----------|--------|-------------|
+| [Conciliación de ventas contra pagos](https://github.com/LeonelQuimey/conciliacion-ventas-pagos) | Compara un sistema de ventas con una pasarela de pagos y clasifica cada diferencia: ventas sin cobrar, cobros duplicados, montos distintos y pagos sin venta. | Python, pandas, SQL, SQLite, pytest |
 | [Pipeline ETL de inflación en Argentina](https://github.com/LeonelQuimey/PortF) | Baja el IPC del INDEC desde datos.gob.ar, lo limpia, calcula la inflación y lo carga en SQLite con carga idempotente y pruebas. | Python, pandas, SQL, SQLite, pytest |
 
 ## Challenges técnicos
